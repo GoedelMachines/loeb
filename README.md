@@ -99,4 +99,4 @@ Design notes are in [`docs/design/`](docs/design/).
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT + NO CLAUDE (MITNC-1.0). See [LICENSE](LICENSE).
